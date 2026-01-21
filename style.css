@@ -1,0 +1,35 @@
+/* body{
+    border: 1px solid;
+    display: flow-root;
+    padding: 20px;
+    margin: 150px;
+} */
+img{
+    float:left;
+    margin: 2%;
+}
+.img2{
+    float: right;
+    margin: 20px;
+}
+/* div{
+    border: 1px solid;
+    height: 50px;
+    width:950px;
+    overflow: auto;
+} */
+
+.block{
+  background-color: blue;
+  height: 150px;
+  width: 150px;
+  display: inline-block;
+  display: none;
+  visibility: hidden;
+}
+span{
+    background-color: brown;
+     height: 150px;
+  width: 150px;
+  display: inline-block;
+}
